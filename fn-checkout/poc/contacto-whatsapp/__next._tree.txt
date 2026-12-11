@@ -7,4 +7,4 @@
 :HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-leaf.svg","image"]
 :HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/logo-floristeria.svg","image"]
 :HL["/prototipos/fn-checkout/poc/contacto-whatsapp/figma/google-g.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"NtGkQ9H1TQC2qiK5npG0Q"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"kgWg0u83mkyWnumlKFXzR"}
