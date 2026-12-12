@@ -1,0 +1,2 @@
+:HL["/prototipos/fn-checkout/v0.2.50/_next/static/chunks/04w7x8vl_vo1b.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"WuZ72f9RDRJ7Qaw-P32Rc"}
