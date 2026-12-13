@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/prototipos/fn-checkout/v0.2.98/_next/static/chunks/05tkq42vxvh18.js","/prototipos/fn-checkout/v0.2.98/_next/static/chunks/0dbhjjzl8qfwv.js","/prototipos/fn-checkout/v0.2.98/_next/static/chunks/0bhn2o_be0knn.js"],"ViewportBoundary"]
+3:I[97367,["/prototipos/fn-checkout/v0.2.98/_next/static/chunks/05tkq42vxvh18.js","/prototipos/fn-checkout/v0.2.98/_next/static/chunks/0dbhjjzl8qfwv.js","/prototipos/fn-checkout/v0.2.98/_next/static/chunks/0bhn2o_be0knn.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Finalizar compra · Flores Navarro"}],["$","meta","1",{"name":"format-detection","content":"telephone=no, address=no, email=no"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"bIxkUPZGtcxlor-I0NfbI"}
