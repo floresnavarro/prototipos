@@ -1,0 +1,3 @@
+:HL["/prototipos/fn-checkout/poc/pdp-movil-v0.41.0/_next/static/chunks/0.x_-hbyxx~zv.css","style"]
+:HL["/prototipos/fn-checkout/poc/pdp-movil-v0.41.0/_next/static/chunks/13.kg7v4p8spv.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"-Bd_1Bj8XM2drq6gF1ca-"}
